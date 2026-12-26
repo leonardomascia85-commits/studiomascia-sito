@@ -34,6 +34,9 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   robots: { index: true, follow: true },
   alternates: { canonical: "/" },
+  verification: {
+    google: "wsAsdRSywH21Jx29nFpxV0IsAs1Gpww_XD3pxlYBCbg",
+  },
   openGraph: {
     siteName: SITE_NAME,
     locale: "it_IT",
