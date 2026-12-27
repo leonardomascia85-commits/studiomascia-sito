@@ -4,6 +4,7 @@ import { useActionState, useEffect } from "react";
 import Link from "next/link";
 import { sendContactMessage, type ContactState } from "@/app/contatti/actions";
 import { trackMetaEvent } from "@/lib/analytics/meta-pixel";
+import { trackGoogleAdsLeadConversion } from "@/lib/analytics/google-tag";
 
 const TOPICS = [
   "Consulenza fiscale e tributaria",
@@ -28,6 +29,7 @@ export function ContactForm() {
   useEffect(() => {
     if (state?.success) {
       trackMetaEvent("Contact");
+      trackGoogleAdsLeadConversion();
     }
   }, [state?.success]);
 
