@@ -30,8 +30,8 @@ export const COSA_INCLUDE = [
     text: "Scelta del codice ATECO corretto, verifica dei requisiti di accesso e attivazione del regime, senza costi aggiuntivi di avvio.",
   },
   {
-    title: "Fatturazione elettronica",
-    text: "Emissione e invio allo SdI di tutte le fatture, con promemoria delle scadenze e controllo di conformità.",
+    title: "Collegamento al cassetto fiscale",
+    text: "Accesso diretto al tuo cassetto fiscale tramite delega, per estrarre i dati fiscali e le fatture necessarie alla tua gestione, senza che tu debba raccogliere e inviarci nulla a mano.",
   },
   {
     title: "F24 e versamenti",
@@ -57,7 +57,7 @@ export const OFFERTA = {
   nota: "Nessun vincolo annuale: puoi disdire con un preavviso di 30 giorni.",
   incluso: [
     "Apertura Partita IVA (se non già aperta)",
-    "Fatturazione elettronica illimitata",
+    "Collegamento diretto al cassetto fiscale per l'estrazione dei dati",
     "F24 e versamenti contributivi",
     "Dichiarazione dei redditi annuale",
     "Consulenza continuativa via telefono ed email",
