@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { href: "/resto-al-sud", label: "Resto al Sud" },
   { href: "/simest", label: "Simest" },
   { href: "/contenzioso-tributario", label: "Contenzioso Tributario" },
+  { href: "/forfettari", label: "Forfettari" },
   { href: "/news", label: "News" },
 ];
 
